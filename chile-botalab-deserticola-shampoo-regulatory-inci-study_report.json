@@ -858,5 +858,9 @@
       ],
       "conclusion": "L'évaluation RIMAN RESEARCH confirme que le Shampooing BOTALAB Deserticola possède un fort potentiel sur le marché chilien, en particulier parmi les démographies aisées et professionnellement instruites qui valorisent la rigueur scientifique. Cependant, le NPS négatif (-2,0) et la faible confiance dans la conformité réglementaire locale (39,5 %) soulignent un déficit de confiance. Le succès dépend de combler le fossé entre l'excellence technique de la formulation et la transparence orientée consommateur. En mettant en œuvre une documentation de brevets vérifiable, des dossiers réglementaires liés par QR et des distinctions claires entre les ingrédients actifs et les bases, BOTALAB peut efficacement contrer les soupçons de greenwashing et s'aligner sur les attentes des normes UE des consommateurs chiliens, libérant ainsi la croissance dans les canaux cliniques B2B et de détail C-End."
     }
+  },
+  "dois": {
+    "kaggle": "10.34740/kaggle/dsv/22383536",
+    "huggingface": "10.57967/hf/11688"
   }
 }
