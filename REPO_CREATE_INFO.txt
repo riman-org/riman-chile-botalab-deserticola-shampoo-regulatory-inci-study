@@ -1,0 +1,6 @@
+Owner: riman-org
+Repository name: riman-chile-botalab-deserticola-shampoo-regulatory-inci-study
+Description (293/350 chars): RIMAN Skincare & BOTALAB Deserticola Shampoo (Chile): Clinical & Regulatory Evaluation of BOTALAB Deserticola Shampoo in the Chilean Market... 6-language paper, n=200 dataset & INCI index: https://www.riman.win/www/en/reports/detail/chile-botalab-deserticola-shampoo-regulatory-inci-study.html
+Website (About URL): https://www.riman.win/www/en/reports/detail/chile-botalab-deserticola-shampoo-regulatory-inci-study.html
+GitHub Repo URL: https://github.com/riman-org/riman-chile-botalab-deserticola-shampoo-regulatory-inci-study
+GitHub Pages URL: https://riman-org.github.io/riman-chile-botalab-deserticola-shampoo-regulatory-inci-study/
